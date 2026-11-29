@@ -5,6 +5,8 @@
   "type": "module",
   "description": "Prototipo jugable del Mundo 1 (PWA, JS vanilla). Sin dependencias.",
   "scripts": {
-    "test": "node --test tests/"
+    "test": "node --test tests/",
+    "build": "node tools/build.mjs",
+    "deploy": "npm run build && npx --yes wrangler pages deploy dist --project-name cuida-tu-kaiju --branch main"
   }
 }

@@ -1,7 +1,17 @@
 # Cuida tu Kaiju — prototipo jugable del Mundo 1 (PWA)
 
 Pradera de la Granja con Bombo: 4 niveles, JS vanilla (ES modules), Canvas 2D isométrico y DOM para el HUD.
-Sin npm, sin dependencias y sin paso de build. Diseño fuente: `..\GameDesign\CuidaTuKaiju_Storyboard_GDD.md`.
+Sin dependencias y 100% en el cliente (funciona sin conexión e instalable como PWA).
+
+🎮 **Jugar ahora en vivo:** [https://cuida-tu-kaiju.pages.dev](https://cuida-tu-kaiju.pages.dev)
+
+## Capturas de pantalla
+
+| Selección de cuidador | Mapa del Mundo 1 | Historia | Gameplay isométrico |
+| :---: | :---: | :---: | :---: |
+| ![Selección de cuidador](docs/screenshots/01-personaje.png) | ![Mapa del Mundo 1](docs/screenshots/02-mapa.png) | ![Escena introductoria](docs/screenshots/03-escena.png) | ![Gameplay en Nivel 1](docs/screenshots/04-gameplay.png) |
+
+Diseño fuente: `..\GameDesign\CuidaTuKaiju_Storyboard_GDD.md`.
 
 ## Cómo correrlo
 
