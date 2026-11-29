@@ -1,0 +1,10 @@
+{
+  "name": "cuida-tu-kaiju-prototipo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototipo jugable del Mundo 1 (PWA, JS vanilla). Sin dependencias.",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
